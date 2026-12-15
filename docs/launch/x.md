@@ -6,3 +6,5 @@
 
 给 curator 的 pitch：
 Hi — I open-sourced a Muse skill (account hosting + scheduled mass-send by Muse) that runs a WeChat Official Account end to end (QR takeover, hotspot topics, original writing, licensed photos, newspaper-style layout, scheduled mass-send), triggered by one sentence. It explicitly avoids scraping/reposting and keeps AI disclosure. Might fit your agent-skills list: https://github.com/oaze-aigc/wechat-official-account-ops-skill
+
+口径说明：需 Muse 环境 + 公众号管理员扫码授权；全链路自动到草稿与定时发布，发表前的管理员扫码确认由账号主人完成（微信安全机制，无法绕过），不是零人工无人值守。

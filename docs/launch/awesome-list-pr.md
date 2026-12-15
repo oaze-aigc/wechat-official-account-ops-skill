@@ -10,3 +10,5 @@ Adds `wechat-official-account-ops-skill`, a Muse skill for hosting a WeChat Offi
 - Notes: benchmark media only for topic/structure reference; no reposting; AI disclosure retained; licensed images only.
 
 提交前确认目标 awesome-list 的收录格式与分类，条目按其 CONTRIBUTING 模板写，一行描述，不加营销词。
+
+口径说明：需 Muse 环境 + 公众号管理员扫码授权；全链路自动到草稿与定时发布，发表前的管理员扫码确认由账号主人完成（微信安全机制，无法绕过），不是零人工无人值守。
