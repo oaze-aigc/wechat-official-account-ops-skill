@@ -3,7 +3,7 @@
 Title: Add wechat-official-account-ops-skill
 
 Body:
-Adds `wechat-official-account-ops-skill`, a skill for hosting a WeChat Official Account end to end: QR-code login takeover, daily hotspot topic selection, original article writing, licensed real-photo illustration with source attribution, newspaper-style layout, and scheduled morning/evening mass-send. Trigger phrase: 「帮我托管微信公众号」.
+Adds `wechat-official-account-ops-skill`, a Muse skill for hosting a WeChat Official Account end to end (Muse hosts the account login and scheduled mass-send): QR-code login takeover, daily hotspot topic selection, original article writing, licensed real-photo illustration with source attribution, newspaper-style layout, and scheduled morning/evening mass-send. Trigger phrase: 「帮我托管微信公众号」.
 
 - Repo: https://github.com/oaze-aigc/wechat-official-account-ops-skill
 - License: MIT
