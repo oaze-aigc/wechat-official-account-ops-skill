@@ -1,6 +1,6 @@
 ---
 name: wechat_official_account_ops
-description: Host and auto-operate a WeChat Official Account (公众号) end to end for any user in China — QR login takeover, positioning, daily hotspot topic selection, original writing, licensed real-photo illustration, newspaper-style layout, draft/publish, and morning/evening scheduled runs. Use when the user asks to 托管/自动运营公众号, benchmark a media account, or set up daily Official Account publishing.
+description: Host and auto-operate a WeChat Official Account (公众号) end to end for any user in China — QR login takeover, positioning, daily hotspot topic selection, original writing, licensed real-photo illustration, newspaper-style layout, draft/publish, and morning/evening scheduled runs. 触发词「帮我托管微信公众号」。Use when the user asks to 托管/自动运营公众号, benchmark a media account, or set up daily Official Account publishing.
 ---
 
 # WeChat Official Account Ops （全国通用版）
