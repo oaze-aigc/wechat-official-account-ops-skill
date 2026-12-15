@@ -1,0 +1,12 @@
+# Awesome-list 提交 PR 描述（中性事实版）
+
+Title: Add wechat-official-account-ops-skill
+
+Body:
+Adds `wechat-official-account-ops-skill`, a skill for hosting a WeChat Official Account end to end: QR-code login takeover, daily hotspot topic selection, original article writing, licensed real-photo illustration with source attribution, newspaper-style layout, and scheduled morning/evening mass-send. Trigger phrase: 「帮我托管微信公众号」.
+
+- Repo: https://github.com/oaze-aigc/wechat-official-account-ops-skill
+- License: MIT
+- Notes: benchmark media only for topic/structure reference; no reposting; AI disclosure retained; licensed images only.
+
+提交前确认目标 awesome-list 的收录格式与分类，条目按其 CONTRIBUTING 模板写，一行描述，不加营销词。
