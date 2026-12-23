@@ -73,7 +73,7 @@ Muse 会自动托管账号并按全链路流程走：扫码登录接管 → 核�
 
 ## Changelog
 
-版本记录见 [Releases](https://github.com/oaze-aigc/wechat-official-account-ops-skill/releases)。
+**v1.2.0（2026-12-23）**：真实托管一周复盘升级——配置清单、登录码/发表确认码辨别、发布前视觉 QA、草稿堆积治理、争议选题双源规则、数据止损线，另加文章骨架与配置模板（`templates/`）。详见 [CHANGELOG.md](CHANGELOG.md) 与 [Releases](https://github.com/oaze-aigc/wechat-official-account-ops-skill/releases)。
 
 ## 边界（完整版）
 

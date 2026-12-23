@@ -1,0 +1,12 @@
+# 托管配置示例：改成你自己的，写进定时任务指令里
+account_name: "{账号名}"
+column_name: "{账号名}看热点"
+benchmark_media: ["新京报", "澎湃新闻"]   # 只对标选题/标题/结构，不搬运原文
+city: "{城市}"
+schedule:
+  morning: { prepare: "06:50", publish: "07:30", mode: "发表（不推送）" }
+  evening: { prepare: "18:50", publish: "19:30", mode: "群发推送" }
+  timezone: "Asia/Shanghai"
+articles_per_group: 3        # 头条时效 / 二条民生 / 三条生活
+autonomy: "审稿制"            # 审稿制 → 半自动 → 全自动，用户明确说不用审核才升档
+stop_loss: "连续7天单篇阅读<10 触发复盘报告"
